@@ -1,0 +1,135 @@
+body {
+  color: #777777;
+}
+/* Fixed-width container */
+.container {
+    max-width: 1140px; /* Adjust based on your design */
+    padding-right: 15px; /* Bootstrap default padding */
+    padding-left: 15px; /* Bootstrap default padding */
+    margin-right: auto; /* Centers the container horizontally */
+    margin-left: auto; /* Centers the container horizontally */
+}
+
+/* Full-width container */
+.container-fluid {
+    padding-right: 15px; /* Bootstrap default padding */
+    padding-left: 15px; /* Bootstrap default padding */
+    margin-right: auto; /* Centers the container horizontally */
+    margin-left: auto; /* Centers the container horizontally */
+}
+
+.product-container{
+  display: flex;
+  align-items: center;
+  margin-top: 50px;
+}
+.product-image {
+  margin-right: 50px;
+  flex-basis: 50%;
+}
+.product-image img {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+}
+.breadcrumbs {
+    font-size: 14px;
+    color: #666;
+}
+
+.breadcrumbs a {
+    text-decoration: none;
+    color: #666;
+}
+
+.breadcrumbs .breadcrumb-divider {
+    margin: 0 5px;
+}
+
+.breadcrumbs .current-page {
+    font-weight: bold;
+    color: #333;
+}
+
+.product-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+/* CSS */
+.regular-price {
+  text-decoration: line-through;
+  color: #888; /* or any other color you prefer for the regular price */
+}
+
+.sale-price {
+  font-weight: bold; /* or any other style you prefer for the sale price */
+  color: #c00; /* or any other color you prefer for the sale price */
+  font-size: 1.5rem;
+  /* font-weight: 700; */
+  line-height: 1;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.color-circle {
+    display: inline-block;
+    width: 24px; /* Adjust size as needed */
+    height: 24px; /* Adjust size as needed */
+    border-radius: 50%;
+    margin-right: 5px; /* Adjust spacing as needed */
+    border: 1px solid #ccc; /* Add border for contrast */
+    vertical-align: middle;
+}
+.product-desc {
+  font-size: 1.1428em;
+  line-height: 1.6875;
+  letter-spacing: -0.015em;
+}
+.product-details {
+  flex-basis: 50%;
+}
+.product-details h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.product-details p {
+  margin: 5px 0;
+  line-height: 1.6;
+}
+.quantity-container {
+    display: flex;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.quantity-label {
+    margin-right: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.quantity-input {
+    width: 50px;
+    padding: 5px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+}
+
+.quantity-input:focus {
+    border-color: #00bcd4;
+}
+.enquire-button {
+  background-color: #a94442;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  display: inline-block;
+  margin: 20px 0;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
